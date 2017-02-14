@@ -2,7 +2,7 @@
 
 * [Introduction](Introduction.md)
 * Setting
-  * [History and Timeline](setting/History.md)
+  * [History and Timeline](History.md)
   * [Magic of the Spheres](setting/Magic.md)
   * [Technology](setting/Technology.md)
   * [Societies](setting/Societies.md)
