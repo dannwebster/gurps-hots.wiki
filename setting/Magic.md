@@ -1,6 +1,6 @@
 # Setting: The Magic of the Spheres
 ![The Spheres Topology](../images/sphere-topology.png)
-[[https://github.com/dannwebster/gurps-hots.wiki/blob/master/images/sphere-topology.png.png|alt=The Spheres Topology]]
+[[https://github.com/dannwebster/gurps-hots.wiki/blob/master/images/sphere-topology.png|alt=The Spheres Topology]]
 
 ## The Higher Spheres
 ### Celestial Sphere
