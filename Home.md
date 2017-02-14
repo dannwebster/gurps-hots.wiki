@@ -11,5 +11,5 @@
   * X [Character Points](characters/Points.md)
   * [Character Archetypes](characters/Archetypes.md)
   * X [Important Considerations](characters/Considerations.md)
-  * [Powers](characters/Powers.md)
+  * [Powers](Powers)
   * [Advantages, Disadvantages, and Skills](characters/Traits.md)
