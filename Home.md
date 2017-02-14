@@ -1,15 +1,15 @@
 # Harmony of the Spheres
 
-* [Introduction](Introduction.md)
+* [Introduction](Introduction)
 * Setting
-  * [History and Timeline](History.md)
-  * [Magic of the Spheres](setting/Magic.md)
-  * [Technology](setting/Technology.md)
-  * [Societies](setting/Societies.md)
-  * [History and Timeline](setting/History.md)
+  * [History and Timeline](History)
+  * [Magic of the Spheres](Magic)
+  * [Technology](Technology)
+  * [Societies](Societies)
+  * [History and Timeline](History)
 * Characters
-  * X [Character Points](characters/Points.md)
-  * [Character Archetypes](characters/Archetypes.md)
-  * X [Important Considerations](characters/Considerations.md)
+  * X [Character Points](Points)
+  * [Character Archetypes](Archetypes)
+  * X [Important Considerations](Considerations)
   * [Powers](Powers)
-  * [Advantages, Disadvantages, and Skills](characters/Traits.md)
+  * [Advantages, Disadvantages, and Skills](Traits)
