@@ -10,4 +10,4 @@ impostors best represent the Chameleon.
 * Regain a point of Willpower whenever you fool
 someone into thinking you’re someone else for your
 own (or your pack or coterie‘s) benefit.
------
+

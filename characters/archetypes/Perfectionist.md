@@ -18,4 +18,4 @@ your goal without any demonstrable flaw or
 impediment, and regain a Willpower point whenever
 you motivate another character to succeed as a result
 of your own shining example.
------
+

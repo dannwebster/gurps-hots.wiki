@@ -14,4 +14,4 @@ side of the issue.
 * Regain a point of Willpower when you suffer
 some amount of damage or loss of a definable resource
 for your ideals or another’s immediate gain.
------
+

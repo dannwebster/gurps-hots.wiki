@@ -18,4 +18,4 @@ is more than just a dice roll; it’s an entire dramatic
 situation. Especially difficult victories may, at
 the Storyteller’s discretion, allow you to regain multiple
 Willpower points.
------
+

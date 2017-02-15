@@ -23,4 +23,4 @@ Eye of the Storm Archetype.
 * Regain a point of Willpower whenever a ruckus,
 riot, or less violent but equally chaotic phenomenon
 occurs around you.
------
+

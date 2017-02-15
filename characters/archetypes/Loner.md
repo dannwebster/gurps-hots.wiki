@@ -15,4 +15,4 @@ is a law.
 * Regain a point of Willpower when you accomplish
 something by yourself, yet which still benefits the
 coterie in some way.
------
+

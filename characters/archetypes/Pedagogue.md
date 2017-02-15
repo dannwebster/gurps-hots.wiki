@@ -15,4 +15,4 @@ on the journey.
 * Regain one point of Willpower whenever you see
 or learn of someone who has benefited from the wisdom
 you shared with them.
------
+

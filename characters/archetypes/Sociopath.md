@@ -15,4 +15,4 @@ down. This count includes times when you are the only
 killer, and it needs not result from a massive combat —
 like killing every member of a movie audience or gunning
 down defenseless patrons in a bank robbery.
------
+

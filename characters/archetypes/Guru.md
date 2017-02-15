@@ -30,4 +30,4 @@ contrary to his self-interest in doing so.
 * Regain a point of Willpower any time an action
 in pursuit of your ideals furthers your goals and brings
 your ideal closer to fruition.
------
+

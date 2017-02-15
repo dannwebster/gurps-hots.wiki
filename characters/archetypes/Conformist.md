@@ -16,4 +16,4 @@ supporters of a titled vampire or rising star.
 * Regain a point of Willpower whenever the group
 or your supported leader achieves a goal due to your
 support.
------
+

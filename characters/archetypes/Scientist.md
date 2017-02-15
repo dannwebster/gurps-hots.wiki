@@ -13,4 +13,4 @@ sticks by it.
 * Regain Willpower any time a logical, systematic
 approach to a problem helps you solve it, or information
 gathered logically is of use in another, similar situation.
------
+

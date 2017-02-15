@@ -20,4 +20,4 @@ up.
 * Regain a point of Willpower whenever you manage
 to convince someone to help you with no gain to
 herself, or to nurture you.
------
+

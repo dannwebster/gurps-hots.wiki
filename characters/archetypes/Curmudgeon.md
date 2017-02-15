@@ -21,4 +21,4 @@ ghoul is going to do something really reckless.”
 You may simply whisper your prophecy of grief to the
 Storyteller if you wish, instead of announcing it to the
 whole troupe.
------
+

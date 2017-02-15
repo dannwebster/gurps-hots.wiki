@@ -18,4 +18,4 @@ This redemption should be of the same magnitude
 as the transgression — the greater the crime, the
 greater the penance. The Storyteller is the ultimate arbiter
 of what constitutes a reasonable act of reparation.
------
+

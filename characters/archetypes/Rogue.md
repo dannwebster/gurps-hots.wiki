@@ -19,4 +19,4 @@ you regain two points of Willpower. As well, you may
 regain a point of Willpower when your efforts benefit
 the group to which you belong when that benefit comes
 at the expense of another group.
------
+

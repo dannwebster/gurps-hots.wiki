@@ -24,4 +24,4 @@ should take rebellion against “all authority” with a
 grain of salt, and apply the Willpower reward for such
 a broad concept to only greater and greater actions of
 insurgency.
------
+

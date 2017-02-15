@@ -17,4 +17,4 @@ are to fulfill, the better it feels to accomplish them. At
 Storyteller discretion, pulling off a spectacular success
 or fulfilling a lengthy mission may well be worth additional
 Willpower points.
------
+

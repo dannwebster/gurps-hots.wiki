@@ -13,4 +13,4 @@ validate themselves.
 
 * Regain a point of Willpower whenever you successfully
 protect or nurture someone else.
------
+

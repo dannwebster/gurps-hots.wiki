@@ -17,4 +17,4 @@ and mortal prey almost indistinguishable physically.
 * Regain a point of Willpower any time you manage
 to lift others’ spirits, especially if you are able to assuage
 your own pain in the process.
------
+

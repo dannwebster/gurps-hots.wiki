@@ -15,4 +15,4 @@ stamping infernalism out of the Sword of Caine.
 
 * Regain a point of Willpower whenever you accomplish
 some task that directly relates to your cause.
------
+

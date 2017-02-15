@@ -10,4 +10,4 @@ the Creep Show Archetype.
 
 * Regain a point of Willpower whenever someone
 recoils from you in horror or otherwise reacts in fear.
------
+

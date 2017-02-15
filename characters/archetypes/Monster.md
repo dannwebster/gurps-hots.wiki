@@ -29,4 +29,4 @@ and those rewards should come as a result of the
 character challenging his own descent into the Beast,
 not rampaging ungovernably because he gains an everrefreshing
 pool of bonus dice.
------
+

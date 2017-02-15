@@ -15,4 +15,4 @@ a successful “sale” of any commodity. Commodities
 need not be physical items; they may be bits of information,
 favors, or other intangibles.
 
------
+

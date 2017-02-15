@@ -18,4 +18,4 @@ your cause or convert another character to the same
 passion. Conversely, lose a point of temporary Willpower
 whenever you are denied your passion or it is
 badly lost to you.
------
+

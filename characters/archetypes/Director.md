@@ -14,4 +14,4 @@ new leaders or factional movements.
 * Regain a point of Willpower when you influence
 or aid a group or influential individual in the completion
 of a difficult task.
------
+

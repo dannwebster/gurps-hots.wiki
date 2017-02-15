@@ -14,4 +14,4 @@ thralls.
 impress another person. Ultimately, the Storyteller
 is the arbiter of how much you dazzle someone, even
 in the case of other players’ characters.
------
+

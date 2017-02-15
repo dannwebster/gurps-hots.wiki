@@ -17,4 +17,4 @@ enjoy yourself and can fully express your exultation. At
 the Storyteller’s option, a particularly fabulous revel
 may yield multiple Willpower points.
 
------
+

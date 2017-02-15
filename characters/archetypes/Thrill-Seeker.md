@@ -18,4 +18,4 @@ Thrill-Seekers are not stupid, however, and
 the Storyteller may choose not to reward a player who
 heedlessly sends her character into danger for the sole
 intent of harvesting Willpower.
------
+

@@ -13,4 +13,4 @@ person.
 * Regain a point of Willpower whenever you inflict
 pain upon someone for no reason other than your own
 pleasure.
------
+

@@ -16,4 +16,4 @@ ways turn out to be the best. Also, regain a point of
 Willpower any time you adhere to one of your previously
 espoused positions and it proves to be a wise
 course of action.
------
+

@@ -16,4 +16,4 @@ of Traditions or Sect customs.
 
 * Regain a point of Willpower any time you are able
 to flout social mores without retribution.
------
+
