@@ -5,6 +5,12 @@
 Character Archteypes, Nature, and Demeanor are concepts taken from White Wolf's _World of Darkness_ games. While
 these terms have no mechanical representation in GURPS terms, they can be helpful in guiding player choices.
 
+Additionally, since this setting uses Will Points to fuel Powers, we will be using the rules for regaining Willpower for specific actions in line with a character's Nature.
+
+For example, a character with the Architect Nature can regain a Will Point by 'establish[ing] something of importance or lasting value.'
+
+To represent Nature and Demeanor on a GCS character sheet, add a _Advantage Container_ named "Archetypes", then add two [0]-point Advantages. Nature and Demeanor.
+
 ## Nature and Demeanor
 Nature and Demeanor, are two non-mechanical Traits based on a list of Archetypes (see below).
 These traits can help players understand their characters' personalities, and help chose other Traits
