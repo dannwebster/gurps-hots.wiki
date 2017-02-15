@@ -67,7 +67,7 @@ sphere.
 
 ### Attunements [Variable]
 Attunements represent intrinsic capabilities to channel Spritis and Will to immediately enhance physical capabilities.
-See [Attunements](./Attunements.md) for more details.
+See [Attunements](Attunements) for more details.
 
 ### Perk: True Name [1]
 You know the True Name of one Entity (Spiritual, Human, Animal, etc). You must specify the exact Entity at the time of character creation. This gives a +4 to perform rituals where that Entity is the subject of the casting, OR where that entity can provide significant assistance in the ritual (GMs discression). You can take this more than once, and you can choose to know your own True Name.
