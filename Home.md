@@ -2,14 +2,13 @@
 
 * [Introduction](Introduction)
 * Setting
-  * [History and Timeline](History)
-  * [Magic of the Spheres](Magic)
-  * [Technology](Technology)
-  * [Societies](Societies)
-  * [History and Timeline](History)
+  * Complete: [Magic of the Spheres](Magic)
+  * Complete: [Societies](Societies)
+  * NOT STARTED: [History and Timeline](History)
+  * NOT STARTED: [Technology](Technology)
 * Characters
-  * X [Character Points](Points)
-  * [Character Archetypes](Archetypes)
-  * X [Important Considerations](Considerations)
-  * [Powers](Powers)
-  * [Advantages, Disadvantages, and Skills](Traits)
+  * Complete: [Character Points](Points)
+  * Complete: [Character Archetypes](Archetypes)
+  * Complete: [Important Considerations](Considerations)
+  * Complete: [Powers](Powers)
+  * Complete: [Advantages, Disadvantages, and Skills](Traits)
