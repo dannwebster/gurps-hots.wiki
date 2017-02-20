@@ -38,7 +38,7 @@ a character’s true personality, merely the most dominant.
 
 * [Architect](Architect): You build something of lasting value.
 * [Autocrat](Autocrat): You need control.
-* [Bon Vivant](Bon Vivant): Life is for pleasure.
+* [Bon Vivant](BonVivant): Life is for pleasure.
 * [Bravo](Bravo): Might makes right.
 * [Capitalist](Capitalist): Why give it away for free when you can sell it?
 * [Caregiver](Caregiver): Everyone needs nurturing.
