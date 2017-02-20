@@ -54,7 +54,7 @@ a character’s true personality, merely the most dominant.
 * [Deviant](Deviant): The status quo is for sheep.
 * [Director](Director): You oversee what must be done.
 * [Enigma](Enigma): Just when people think they’ve figured you out, you change the game.
-* [Eye of the Storm](Eye of the Storm): Chaos and havoc follow you, but it never gets to you.
+* [Eye of the Storm](EyeOfTheStorm): Chaos and havoc follow you, but it never gets to you.
 * [Fanatic](Fanatic): The cause is all that matters.
 * [Gallant](Gallant): You’re not the showstopper: you’re the show!
 * [Guru](Guru): People find you spiritually compelling.
