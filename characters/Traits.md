@@ -29,7 +29,7 @@ Classes of Sphere Detection are:
 * Lower Spheres: (Semi-Common) [15]: Corporeal, Empathic, Empyreal, Infernal
 * Limnal Spheres: (Semi-Common) [15]: Zoetic, Sylvan, Material
 * Extra-Planar Spheres: (Occasional) [10]: Celestial, Infernal
-* Technical Spheres: (Occasional) [10]: Corporeal, Empyreal
+* Technical Spheres: (Occasional) [10]: Material, Empyreal
 * One Sphere: (Rare) [5]
 
 Modifying it with a (-10%) for being part of the Sphere power.
