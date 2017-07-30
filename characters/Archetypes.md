@@ -48,7 +48,7 @@ a character’s true personality, merely the most dominant.
 * [Competitor](Competitor): You must be the best.
 * [Conformist](Conformist): You follow and assist.
 * [Conniver](Conniver): Others exist for your benefit.
-* [Creep Show](Creep Show): Disgusting the straights makes you smile.
+* [Creep Show](CreepShow): Disgusting the straights makes you smile.
 * [Curmudgeon](Curmudgeon): Everything has its flaws.
 * [Dabbler](Dabbler): It’s always about the next big thing.
 * [Deviant](Deviant): The status quo is for sheep.
