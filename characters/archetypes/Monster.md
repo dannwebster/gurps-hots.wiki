@@ -12,7 +12,8 @@ Monster Archetype. Kindred Monsters include many
 Sabbat, degenerate Kindred elders, and those who never
 adjust properly to what they have become after the
 Embrace.
-— Malignant deeds reinforce the Monster’s sense
+
+* Malignant deeds reinforce the Monster’s sense
 of purpose. Monster characters should pick a specific
 atrocity, regaining Willpower whenever they indulge
 that urge. For example, a tempter regains Willpower

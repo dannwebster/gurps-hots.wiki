@@ -12,3 +12,4 @@
   * Complete: [Important Considerations](Considerations)
   * Complete: [Powers](Powers)
   * Complete: [Advantages, Disadvantages, and Skills](Traits)
+  * Complete: [Willpower and Will Points](Will)

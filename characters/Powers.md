@@ -40,6 +40,7 @@
 * Rapier Wit
 * Visualization
 * Dominance
+* Psychometry
 
 ### Ethereal Sphere
 * Medium
@@ -97,6 +98,7 @@
 * Regeneration
 * Regrowth
 * Catfall
+* Psychometry
 
 ## The Baser Spheres
 ### Material Sphere
@@ -133,3 +135,4 @@
 * Healing
 * Claws
 * Striker
+* Psychometry
